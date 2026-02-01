@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Listing</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f4f6f8;   
+    }
+    h2 {
+        color: #32c156;   
+    }
+    .controls {
+        margin-bottom: 20px;
+    }
+    select {
+        padding: 6px 10px;
+        margin-right: 10px;
+        background-color: #ffffff;
+        color: #2c3e50;
+        border: 1px solid #cfd6dc;
+        border-radius: 4px;
+    }
+
+    .product {
+        background-color: #ffffff;
+        border: 1px solid #dcdfe3;
+        border-left: 5px solid #c722a3;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+</style>
+
+</head>
+<body>
+<h2>E-Commerce Product Page</h2>
+<div class="controls">
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Books">Books</option>
+        <option value="Home">Home</option>
+    </select>
+   <select id="sortOption">
+        <option value="">Sort By</option>
+        <option value="price-asc">Price: Low → High</option>
+        <option value="price-desc">Price: High → Low</option>
+        <option value="name-asc">Name: A → Z</option>
+        <option value="name-desc">Name: Z → A</option>
+        <option value="rating-asc">Rating: Low → High</option>
+        <option value="rating-desc">Rating: High → Low</option>
+    </select>
+</div>
+<div id="productList"></div>
+<script src="e-com_js.js"></script>
+</body>
+</html>
